@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <meta name="theme-color" content="#11151a" />
+  <title>Neon Bay — Midnight Drive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Neon Bay open-world driving game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">NB</span><div><strong>NEON BAY</strong><small>OPEN CITY · 01:42 AM</small></div></div>
+      <div class="top-center"><span class="live-dot"></span><span id="statusText">CITY IS ALIVE</span></div>
+      <button id="soundBtn" class="icon-btn" aria-label="Toggle sound">♫ <span>SOUND</span></button>
+    </header>
+    <section class="mission-card">
+      <div class="eyebrow"><span class="eyebrow-icon">✦</span> TONIGHT'S DRIVE <span class="mission-count" id="missionCount">01 / 03</span></div>
+      <h1 id="missionTitle">Meet the city</h1>
+      <p id="missionDesc">Cruise to the waterfront plaza and take in the lights.</p>
+      <div class="mission-progress"><i id="progressBar"></i></div>
+      <div class="destination"><span class="pin">⌖</span><span id="destinationName">WATERFRONT PLAZA</span><span class="distance" id="distanceText">— m</span></div>
+    </section>
+    <div class="right-stack">
+      <section class="map-card"><div class="map-label">NEON BAY <span>MAP</span></div><canvas id="minimap" width="160" height="160"></canvas><div class="map-legend"><i></i> YOU <b>·</b> <em>★</em> DESTINATION</div></section>
+      <section class="ride-card"><div class="ride-head"><span class="car-icon">◈</span><span>YOUR RIDE</span><span class="ride-badge">M SPORT</span></div><strong>BLACK M4 <span>COMPETITION</span></strong><div class="ride-stats"><span>V8 TWIN TURBO</span><span>AWD <i>●</i></span></div><div class="speed-wrap"><div><span class="speed-num" id="speedNum">000</span><span class="speed-unit">KM/H</span></div><div class="fuel"><i id="fuelBar"></i></div></div></section>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <div class="bottom-left"><span class="weather-icon">☾</span><div><strong>Clear night</strong><small>22° · wind 8 km/h</small></div><span class="separator"></span><div class="cash">$ <b>12,450</b><small>WALLET</small></div></div>
+    <div class="controls-hint" id="controlsHint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVE</span><i></i><kbd>E</kbd><span>ENTER CAR</span></div>
+    <div class="mobile-controls" id="mobileControls"><div class="dpad"><button data-key="ArrowUp">▲</button><div><button data-key="ArrowLeft">◀</button><button data-key="ArrowDown">▼</button><button data-key="ArrowRight">▶</button></div></div><div class="action-pad"><button id="mobileAction" class="action-button">GET IN</button><button data-key="Shift" class="boost-button">BOOST</button></div></div>
+    <div class="start-screen" id="startScreen"><div class="start-panel"><div class="start-kicker"><span class="live-dot"></span> A CITY THAT NEVER SLEEPS</div><h2>YOUR NIGHT.<br/><em>YOUR CITY.</em></h2><p>Take the wheel of your fully tuned black M4 and explore Neon Bay. Meet the locals, find the waterfront and stop by the police station.</p><div class="start-car"><span>BMW M4</span><b>COMPETITION</b><i>BLACK EDITION · FULLY MODIFIED</i></div><button id="startBtn" class="start-button">START YOUR DRIVE <span>→</span></button><small class="start-note">NO RUSH. JUST THE OPEN ROAD.</small></div></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
